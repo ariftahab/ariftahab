@@ -2,7 +2,7 @@
 
 Computer engineering student working on **retrieval-augmented generation (RAG) and LLM agents**. I like building things end to end, from document ingestion and retrieval to a usable interface, and measuring whether each change actually helps. Outside of code I'm a cyclist, which led to one of my projects below.
 
-**Website:** [ariftahab.github.io](https://ariftahab.github.io) · **Contact:** [LinkedIn](https://www.linkedin.com/in/arif-taha-b%C3%BClb%C3%BCl-824a451b4/)
+**Website:** [ariftahab.dev](https://ariftahab.dev) · **Contact:** [LinkedIn](https://www.linkedin.com/in/arif-taha-b%C3%BClb%C3%BCl-824a451b4/)
 
 ---
 
@@ -47,7 +47,7 @@ A single-user personal assistant harness built with LangGraph, focused on **memo
 
 - **[STM32-GPS](https://github.com/ariftahab/STM32-GPS)**: A GPS location tracker on an **STM32H743** microcontroller, built for an embedded systems course during my Erasmus exchange. It reads the NMEA stream from a NEO-6M module over UART using interrupt-driven reception into a ring buffer, filters `$GPGGA` sentences, and parses UTC time, latitude and longitude. *C, STM32 HAL, UART/interrupts, SWD debugging with ST-Link.*
 - **Smaller / private work:** structured study notes on RAG systems; a first exploratory data analysis with pandas (Titanic dataset).
-- **[Personal website](https://ariftahab.github.io)** ([source](https://github.com/ariftahab/ariftahab.github.io)): projects and writing, built with Astro as a static site and deployed to GitHub Pages. System diagrams are rendered to SVG at build time.
+- **[Personal website](https://ariftahab.dev)** ([source](https://github.com/ariftahab/ariftahab.github.io)): projects and writing, built with Astro as a static site and served from Cloudflare Workers. System diagrams are rendered to SVG at build time.
 
 ---
 
@@ -68,6 +68,6 @@ A single-user personal assistant harness built with LangGraph, focused on **memo
 
 ## Contact
 
-- Website: [ariftahab.github.io](https://ariftahab.github.io)
+- Website: [ariftahab.dev](https://ariftahab.dev)
 - GitHub: [github.com/ariftahab](https://github.com/ariftahab)
 - LinkedIn: [arif-taha-bülbül](https://www.linkedin.com/in/arif-taha-b%C3%BClb%C3%BCl-824a451b4/)
