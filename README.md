@@ -8,7 +8,7 @@ Computer engineering student working on **retrieval-augmented generation (RAG) a
 
 ## Featured projects
 
-### [Path of Assistant](https://github.com/ariftahab/path-of-assistant) [![GitHub stars](https://img.shields.io/github/stars/ariftahab/path-of-assistant?style=social)](https://github.com/ariftahab/path-of-assistant/stargazers)
+### [Path of Assistant](https://github.com/ariftahab/path-of-assistant) [![GitHub stars](https://img.shields.io/github/stars/ariftahab/path-of-assistant?style=flat-square&logo=github&label=%E2%98%85&color=e3b341&labelColor=21262d)](https://github.com/ariftahab/path-of-assistant/stargazers)
 An open-source, local-first AI build assistant for **Path of Exile 2**, used as a companion to Path of Building 2 (PoB2). It imports a character from PoB2, shows its gear, gems and the full 5,422-node passive tree in a chat-first workspace, and answers build questions without any paid LLM API key. Answers come from a local CLI agent the user picks (Gemini, Codex, Claude Code and 7 others), while every number (tree path costs, item DPS, resistances, character DPS) is calculated in deterministic code, so the model never has to guess it. A Windows in-game overlay gives an instant upgrade or downgrade verdict for any item copied with `Ctrl+C`, and the same tools are also available as an MCP server. Website: [pathofassistant.ariftahab.dev](https://pathofassistant.ariftahab.dev/).
 
 - **App:** FastAPI backend serving a Next.js static export as a single-server desktop app; SQLite build memory and chat history
