@@ -60,21 +60,6 @@ A single-user personal assistant harness built with LangGraph, focused on **memo
 
 ---
 
-## Skills
-
-| Area | Tools and technologies |
-|---|---|
-| Languages | Python, C, Dart, JavaScript, TypeScript |
-| AI / LLM | RAG pipelines, hybrid retrieval (dense + BM25 + RRF), cross-encoder reranking, tool-calling agents, LangChain, LangGraph, Gemini and Claude APIs, sentence-transformers, FAISS, Qdrant, Ollama, Langfuse, MCP |
-| Evaluation | Experiment tracking, validation/dev sets, statistical significance testing (McNemar, Wilcoxon), error analysis |
-| Backend | FastAPI, REST APIs, SQLite, Docker / Docker Compose |
-| Mobile | Flutter, Riverpod, MapLibre, Bluetooth LE |
-| Embedded | STM32 (HAL), UART, interrupts, ring buffers, NMEA parsing |
-| Testing | pytest, Flutter tests, mutation testing (cosmic-ray, mutation_test) |
-| Web | Next.js, Strapi, HTML/CSS/JS |
-
----
-
 ## Contact
 
 - Website: [ariftahab.dev](https://ariftahab.dev)
