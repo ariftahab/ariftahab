@@ -8,6 +8,15 @@ Computer engineering student working on **retrieval-augmented generation (RAG) a
 
 ## Featured projects
 
+### [Path of Assistant](https://github.com/ariftahab/path-of-assistant) [![GitHub stars](https://img.shields.io/github/stars/ariftahab/path-of-assistant?style=social)](https://github.com/ariftahab/path-of-assistant/stargazers)
+An open-source, local-first AI build assistant for **Path of Exile 2**, used as a companion to Path of Building 2 (PoB2). It imports a character from PoB2, shows its gear, gems and the full 5,422-node passive tree in a chat-first workspace, and answers build questions without any paid LLM API key. Answers come from a local CLI agent the user picks (Gemini, Codex, Claude Code and 7 others), while every number (tree path costs, item DPS, resistances, character DPS) is calculated in deterministic code, so the model never has to guess it. A Windows in-game overlay gives an instant upgrade or downgrade verdict for any item copied with `Ctrl+C`, and the same tools are also available as an MCP server. Website: [pathofassistant.ariftahab.dev](https://pathofassistant.ariftahab.dev/).
+
+- **App:** FastAPI backend serving a Next.js static export as a single-server desktop app; SQLite build memory and chat history
+- **Engines:** BFS pathing over the passive tree graph, item DPS parser, headless PoB2 calc engine, poe2wiki.net MediaWiki/Cargo lookups, trade search links
+- **Agents:** pluggable local CLI runtime (10 CLIs), stdio MCP server exposing 14 tools
+- **Overlay:** always-on-top pywebview HUD; reads only copied item text and the game log, Turkish client items translated with the game's own text
+- **Quality:** pytest suite, versioned releases (latest v1.4.1)
+
 ### [mevzuat-rag](https://github.com/ariftahab/mevzuat-rag)
 A Turkish RAG chatbot that answers students' questions about the regulations of Bolu Abant İzzet Baysal University and cites the exact document and article for every claim. It indexes 131 documents (~3,800 article-level chunks), combines dense and lexical retrieval with a cross-encoder reranker, and abstains ("I don't know") when the answer is not in the sources. Every design decision is a logged, single-variable experiment (50+ so far) checked with paired significance tests. On a held-out validation set written in students' own words it reaches **0.88 semantic answer accuracy**, and the README includes a published error analysis.
 
